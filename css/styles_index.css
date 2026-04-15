@@ -1,0 +1,165 @@
+
+/* 
+    Created on : 20 may. 2025, 23:20:17
+    Author     : reyes
+*/
+@import "styles.css";
+
+#popular_categories{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+#categories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 0px 100px;
+    padding-top: 40px;
+    
+}
+
+.categorie_card{
+    background-color: white;
+    border: solid 1px white;
+    border-radius: 10px;
+    width: 18%;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2); 
+    img{
+        width: 45px;
+        height: 45px;
+    } 
+}
+#next_activities{
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+#next_activities_grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 40px;
+    row-gap: 40px;
+    padding: 40px 145px;
+    place-items: center;
+}
+.activity_card{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    img.image_activity{
+        min-width:100%;
+        max-height: 300px;  
+    }
+    h3{
+        padding-left: 20px;
+    }
+}
+.content_card{
+    padding: 0px 20px 10px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.first_content{
+    text-align: left;
+    p{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 8px;
+    }
+}
+.second_content{
+    text-align: right;
+    p{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+    }
+}
+.icon{
+    height: 25px;
+    width: 25px;
+}
+button.activity_book{
+    float:right;
+    margin: 0px 20px 20px 0px;    
+}
+button#more_butoon, button.center_button{
+  display: block;
+  width: fit-content; 
+  margin: 20px auto 0 auto;     
+}
+
+#pack_section{
+    margin: 0px 145px;
+    padding: 70px 0px;
+}
+p.subtitle{
+    text-align: center;
+    font-size: 20px;
+    color: #4b8c96;
+    padding-bottom: 30px;
+}
+#packs{
+    display: flex;
+}
+.pack_card{
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    margin: 0 20px 0 20px;;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2); 
+    border: solid 1px #b58ce3;
+    border-top: solid 10px #b58ce3;
+    border-bottom: solid 10px #b58ce3;
+    h3{
+        font-size: 34px;
+    }
+    p.calling{
+        color: #b58ce3;
+        font-size: 20px;
+    }
+    p.price{
+        font-size: 20px;
+    }
+    strong{
+        font-size: 28px;
+    }
+    p.info_pack{
+        font-size: 20px;
+    }
+}
+#basic, #premium{
+    border: solid 1px #4b8c96;
+    border-top: solid 10px #4b8c96;
+    border-bottom: solid 10px #4b8c96;
+    p.calling{
+        color: #4b8c96;
+    }
+}
+#button_pack_plus, button.pack_button{
+    margin: 15px 0 30px 0;
+    width: 100%;
+}
+#sign_up{
+    padding: 70px 0;
+    background-color: white;
+}
+#call_instructor{
+    padding: 70px 0;
+}
+
+
+
+

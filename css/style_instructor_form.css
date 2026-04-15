@@ -1,0 +1,85 @@
+/* 
+    Created on : 21 may. 2025, 20:02:27
+    Author     : reyes
+*/
+@import "styles.css";
+body{
+    background-color: white;
+}
+button:disabled{
+    background-color: rgba(75,140,150, 0.5);
+    color: #4b8c96;
+}
+#instructor_form{
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;  
+}
+.form_step{
+    background-color: #d2faf5;
+    padding: 20px;
+    border-radius: 20px;
+    border-top: 1px solid #d2faf5;
+    font-size: 18px;
+    margin: 7% 30% 7% 30%; 
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2); 
+}
+.form_step label {
+    display: block;
+    margin-top: 28px;
+}
+
+.form_step input {
+    display: block;      
+    padding: 6px;      
+    box-sizing: border-box;    
+    border-radius: 8px;
+    font-size: 16px;
+}
+#step1 input{
+     width: 100%;         
+}
+.form_step span{
+    color: red;
+}
+button#step1_next{
+    display: block;
+    width: fit-content;
+    margin: 40px auto 30px auto;
+}
+#step2{
+   margin: 7% 10% 7% 10%;
+   width: 80%;
+   height: 100%;
+   overflow: hidden;
+   p{
+       text-align: center;
+   }
+   img{
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+   }
+}
+.buttons_check{
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+#input_check{
+    display: flex;
+    padding: 20px 0;
+}
+#label_check{
+    margin-top: 0;
+}
+#step3 input{
+    width: 100%;
+}
+#step3 p{
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
