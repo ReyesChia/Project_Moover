@@ -1,6 +1,6 @@
 function bookActivity(id_activity){
     const xhr = new XMLHttpRequest();
-    //comentario
+    
     xhr.open ('POST', '../book_management.php', true);
     xhr.setRequestHeader('Content-Type', 'application/json');
     xhr.withCredentials = true;
